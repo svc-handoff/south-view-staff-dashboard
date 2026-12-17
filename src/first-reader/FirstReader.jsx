@@ -200,7 +200,7 @@ function StoryCard({ story, defaultPhoto, onChange, onError }) {
         </section>
         <section>
           <h3>
-            Edited text <span>what gets published; the first line becomes the title</span>
+            Edited text <span>the family's words with spelling and grammar fixes only; this is what gets published</span>
           </h3>
           {editing ? (
             <>

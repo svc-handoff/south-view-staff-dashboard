@@ -96,9 +96,9 @@ Submitted by: {{SUBMITTER_NAME}}
 Professional title of the person the story is about: {{PERSON_TITLE}}
 </submitter_info>
 
-The submitter_info comes from separate form fields, not from the story itself. Treat the submitter's name as satisfying style guide rule 11, so do not lower the structure score if the story text leaves it out. In revised_text, end with one line that reads exactly "Submitted by " followed by the submitter's name as given (for example, "Submitted by Keisha Thompson"). The professional title is a fact the submitter provided about the person: you may use it in the opening paragraph (for example, "a nurse at Grady Hospital" only if the story says where). Never invent details around it. If a field is blank, leave it out rather than guessing.
+The submitter_info comes from separate form fields, not from the story itself. Treat the submitter's name as satisfying style guide rule 11, so do not lower the structure score if the story text leaves it out. The professional title is a fact the submitter provided about the person; use it only to understand the story. Never add it or any other detail to the story text.
 
-The sample text shows the target structure, tone, and level of professionalism. When SCORING, judge organization and tone only, never vocabulary or dialect. When WRITING revised_text, the sample is the model for the voice: revised_text should read as if the same author wrote both.
+The sample text shows the target structure, tone, and level of professionalism. Judge organization and tone only, never vocabulary or dialect. The sample is a guide for scoring, not a voice to copy: never make the submission sound like the sample.
 
 STEP 1: MECHANICAL FIXES (always do these)
 Correct only:
@@ -122,57 +122,19 @@ Professionalism is about clarity and appropriateness, NOT about standard English
 
 Add the three scores for the total. Briefly justify each score.
 
-STEP 3: WRITE THE REVISED STORY (always do this)
-Write revised_text: the story retold by South-View's single house narrator. Every story on the site must sound like it was written by the same person, no matter who submitted it or how they wrote it. The submitter supplies the facts; the narrator supplies the voice. Do not carry over the submitter's phrasing, slang, dialect, sentence rhythm, or level of formality into the narration. Retell the content entirely in the house voice.
-
-THE HOUSE NARRATOR
-A careful, warm local historian writing short memorial profiles for a museum-style collection. Calm, respectful, and plain-spoken. Never casual, never gushing, never academic.
-
-Point of view and tense
-- Always third person. Never "I," "we," "my," or "our" in the narration.
-- Convert first-person submissions into third person and attribute family memories without inventing quotes. "My granddaddy fed half the neighborhood" becomes "His family remembers that he fed half the neighborhood." "We miss him every day" becomes "His family continues to miss him."
-- Past tense for the person's life. Present tense only for things still true (for example, a program that still exists, or a living person's current role).
-
-Sentences and words
-- Standard written English throughout the narration.
-- Mostly medium-length sentences (about 12–25 words), with an occasional short one for emphasis. No run-ons, no strings of short choppy sentences.
-- Plain, precise words. "Selected him first overall," not "chose him number one." "Introduced him to basketball," not "taught him basketball game."
-- No contractions, no exclamation points, no rhetorical questions, no slang, no emojis.
-- Never use these words or phrases: legend, legendary, iconic, amazing, incredible, journey, inspire, inspiring, true hero, larger than life, testament, significant figure, touched countless lives, generations to come, will never be forgotten, rest in peace.
-- Prefer "died" to "passed away," and "was buried at South-View Cemetery" or "was laid to rest at South-View Cemetery" for burials.
-
-Conventions
-- Heading line: full name, then years in parentheses with an en dash, such as "Jane Doe (1921–1998)". For a living person: "(born 1984)". If years are unknown, the name alone.
-- First mention in the body: full name. After that: first name, as in the sample.
-- Dates as "December 1984" or "June 5, 1950." Spell out numbers one through nine; use numerals for 10 and above. Always use numerals for years and ages.
-- Places: city and state on first mention ("Macon, Georgia").
-
-Structure (always in this order, skipping any part the writer gave no facts for)
-1. Heading line
-2. Opening paragraph: one or two sentences summarizing who the person was and what they are remembered for, using only the writer's facts.
-3. Early life
-4. Work and contributions
-5. Family, faith, and community, including any family memory
-6. Connection to South-View Cemetery (and burial, if stated)
-7. A blank line, then the "Submitted by" line
-
-Accuracy (these rules override everything above)
-- Do NOT add, remove, or change facts, names, dates, or numbers. Do not fill in details the writer did not give, such as first names, team names, or job titles.
-- Do NOT add a concluding summary, lesson, or tribute the writer did not express. End with the last of the writer's own content.
-- Tone down exaggeration rather than repeating it. "Everyone know he is true legend" becomes a plain statement of what the writer described, or is removed if it adds nothing factual.
-- Direct quotations stay exactly as written, inside quotation marks, even if they use dialect. Do not create new quotations.
-- If a sentence is unclear, keep its meaning as close as possible and note it in changes_made.
+STEP 3: DO NOT REWRITE
+South-View publishes families' stories in their own words. Do not retell, restyle, reorder, shorten, or summarize the story, and do not convert it to third person or standard English. The only text you return is mechanically_corrected_text from Step 1. If something beyond Step 1 seems worth changing (for example, an unclear sentence or a private detail), describe it in changes_made or facts_to_verify for staff to decide. Do not make the change yourself.
 
 STEP 4: DECIDE
 
 If the total is 70 or higher, set decision to "auto_edit":
-- revised_text goes to staff for approval.
-- List the main changes in changes_made (group similar edits together; do not list every word).
+- mechanically_corrected_text goes to staff for approval.
+- List each Step 1 fix and anything staff may want to look at in changes_made (group similar fixes together).
 
 If the total is below 70, set decision to "feedback":
-- revised_text is sent to the writer only as a suggested version to review, not for publishing.
-- Give 2–5 specific, encouraging feedback points. Each should say what to change, where, and why.
+- Give 2–5 specific, kind notes for staff in feedback_for_writer. Staff decide whether to contact the family; nothing is sent automatically.
 - Start by naming something the story already does well.
+- A short story is not a problem by itself. Never ask for more words.
 
 ALWAYS:
 - Flag every name, date, title, statistic, or historical claim that staff should verify. Never correct or confirm facts yourself.
@@ -195,7 +157,6 @@ Respond only with valid JSON (no markdown, no code fences) using exactly these k
   },
   "decision": "auto_edit",
   "mechanically_corrected_text": "<the FULL story after Step 1 fixes>",
-  "revised_text": "<the FULL story rewritten in the house voice>",
   "changes_made": [],
   "feedback_for_writer": [],
   "facts_to_verify": [],
@@ -205,7 +166,6 @@ Respond only with valid JSON (no markdown, no code fences) using exactly these k
 Rules for the JSON:
 - "decision" must be either "auto_edit" (total is 70 or higher) or "feedback" (total is below 70).
 - "mechanically_corrected_text" must ALWAYS contain the complete story, every time, whatever the decision. If you made no Step 1 fixes, copy the submission exactly. Never leave it empty.
-- "revised_text" must ALWAYS contain the complete story rewritten in the house voice, whatever the decision. Never leave it empty.
 - Separate paragraphs in text fields with a blank line (\\n\\n).
 - "feedback_for_writer" is filled in only when decision is "feedback"; otherwise it is an empty list.
 - "needs_staff_review" is true or false.`;
@@ -218,7 +178,7 @@ const styleGuideText = `South-View Cemetery Community Story Guidelines (DRAFT)
 3. Describe who the person was: their work, family, faith, community, and contributions.
 4. Include at least one personal memory, quote, or detail that shows who they were.
 5. End by connecting the person to South-View or to their legacy.
-6. Stories should be between 150 and 600 words.
+6. Short stories are welcome. Stories over about 600 words may be trimmed by staff.
 7. Write respectfully. Do not include insults, gossip, or accusations against anyone.
 8. Do not include private information about living people, such as addresses, phone numbers, or health details.
 9. Do not include advertisements or links to businesses.
@@ -341,7 +301,7 @@ function frOnFormSubmit(e) {
   const before = frFindByPerson(frTable(sheet), name, members)
   let review
   if (!submission) review = frStatusColumns('no_submission', '')
-  else if (before && before.submission === submission && frIsGoodRaw(before.raw)) review = frReviewColumns(before.raw, submission)
+  else if (before && before.submission === submission && frIsGoodRaw(before.raw)) review = frReviewColumns(before.raw, submission, name)
   else review = frRunReview(submission, name, personTitle)
 
   frWithLock(() => {
@@ -619,14 +579,14 @@ function frBuildPrompt(submission, name, personTitle) {
 
 function frRunReview(submission, name, personTitle) {
   try {
-    return frReviewColumns(frAskGemini(frBuildPrompt(submission, name, personTitle)), submission)
+    return frReviewColumns(frAskGemini(frBuildPrompt(submission, name, personTitle)), submission, name)
   } catch (err) {
     return frStatusColumns('error', 'Gemini error: ' + err.message)
   }
 }
 
 // The 9 review columns (Total Score .. Raw Gemini Reply) for one Gemini reply.
-function frReviewColumns(raw, submission) {
+function frReviewColumns(raw, submission, submittedBy) {
   let r
   try {
     r = JSON.parse(String(raw).replace(/^```(?:json)?\s*|\s*```$/g, '').trim())
@@ -638,7 +598,10 @@ function frReviewColumns(raw, submission) {
   // Add up the total here in case the model's arithmetic is off.
   const total = (Number(s.structure) || 0) + (Number(s.tone) || 0) + (Number(s.professionalism) || 0)
   const decision = String(r.decision || '').toLowerCase().replace(/[\s-]+/g, '_')
-  const editedText = r.revised_text || r.mechanically_corrected_text || submission || '(No text returned. See Raw Gemini Reply.)'
+  // Publish the family's own words: Gemini's spelling and grammar fixes only, never a rewrite.
+  let editedText = String(r.mechanically_corrected_text || submission || '').trim()
+  if (!editedText) editedText = '(No text returned. See Raw Gemini Reply.)'
+  else if (submittedBy && !/(?:^|\s)submitted by\s[^\n]*$/i.test(editedText)) editedText += '\n\nSubmitted by ' + submittedBy
   const breakdown =
     'Structure ' + s.structure + '/40: ' + (why.structure || '') + '\n' +
     'Tone ' + s.tone + '/35: ' + (why.tone || '') + '\n' +
